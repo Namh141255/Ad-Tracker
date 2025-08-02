@@ -1,0 +1,55 @@
+[
+  {
+    "id": 720468303980091,
+    "page_name": "DRMTLGY",
+    "page_profile": "https://www.facebook.com/drmtlgy/",
+    "title": "Save 25% Off Sitewide with code MEM2025",
+    "body": "Love your skin, love your skincare products. Create your day-to-night regimen with all the essentials from DRMTLGY — from serum to SPF. ✨Get huge savings during the Memorial Day Sale✨",
+    "cta": "Shop Now",
+    "link": "https://www.drmtlgy.com/collections/all-products",
+    "image": "https://m.media-amazon.com/images/I/51Caunm2baL._SX466_.jpg",
+    "video": null,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "startDate": "2025-07-05",
+    "likes": 250,
+    "shares": 794,
+    "comments": 120
+  },
+  {
+    "id": "a298a000-5eb6-4a0c-9324-af5138c91d57",
+    "pageName": "ClearDerm",
+    "title": "Glowing Skin Starts Here",
+    "body": "Your daily skincare ritual, redefined.",
+    "cta": "Sign Up",
+    "link": "https://glowup.co/offer",
+    "image": "https://dummyimage.com/600x400/000/fff&text=Ad+1",
+    "video": null,
+    "platforms": [
+      "instagram"
+    ],
+    "startDate": "2025-07-03",
+    "likes": 160,
+    "shares": 989,
+    "comments": 748
+  },
+  {
+    "id": "89e4c31b-ab9e-4698-8132-ebdd44a1502b",
+    "pageName": "BeautyCare",
+    "title": "Hydration Heroes",
+    "body": "Crafted with care for sensitive skin.",
+    "cta": "Sign Up",
+    "link": "https://glowup.co/offer",
+    "image": null,
+    "video": "http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "platforms": [
+      "messenger"
+    ],
+    "startDate": "2025-07-24",
+    "likes": 743,
+    "shares": 485,
+    "comments": 577
+  }
+]
